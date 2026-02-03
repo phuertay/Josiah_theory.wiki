@@ -7,13 +7,12 @@
 
 # Dictionaries
 
-- [downloadable](https://github.com/Josiah-tan/Josiah_theory) json dictionaries:
+- [downloadable](https://github.com/phuertay/Josiah_theory) json dictionaries:
 
 | dictionary                                                                             | description        |
 |----------------------------------------------------------------------------------------|--------------------|
-| [user.json](https://github.com/Josiah-tan/Josiah_theory/blob/main/user.json)           | main Josiah theory |
-| [greek.json](https://github.com/Josiah-tan/Josiah_theory/blob/main/greek.json)         | α β γ              |
-| [stitching.json](https://github.com/Josiah-tan/Josiah_theory/blob/main/stitching.json) | s-p-e-l-l-i-n      |
+| [user.json](https://github.com/phuertay/Josiah_theory/blob/main/user.json)           | main Josiah theory |
+| [greek.json](https://github.com/phuertay/Josiah_theory/blob/main/greek.json)         | α β γ              |
 
 
 # Goals
