@@ -1,5 +1,6 @@
 # Summary
 
+- Companion overlay: [`Josiah_afterburner.py`](https://github.com/phuertay/Josiah_theory/blob/main/Josiah_afterburner.py) invents missing outlines from these guidelines when the parent exists in `josiah_us.json`. Place it in your Plover stack yourself; it does not auto-register.
 - Nothing in Josiah theory is guaranteed to stay the same. Josiah theory has no strict rules, only guidelines.
 - Josiah theory sometimes breaks steno order but tries to do in a consistent and predictable manner
 - Josiah theory does not shy away from large keypresses per stroke and whenever convenient, it switches between orthographic and/or phonetic representations. It does not use any mnemonics (cough, cough ROPE theory)

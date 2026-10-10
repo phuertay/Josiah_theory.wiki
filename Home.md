@@ -7,12 +7,15 @@
 
 # Dictionaries
 
-- [downloadable](https://github.com/phuertay/Josiah_theory) json dictionaries:
+- [downloadable](https://github.com/phuertay/Josiah_theory) dictionaries (US fork):
 
-| dictionary                                                                             | description        |
-|----------------------------------------------------------------------------------------|--------------------|
-| [user.json](https://github.com/phuertay/Josiah_theory/blob/main/user.json)           | main Josiah theory |
-| [greek.json](https://github.com/phuertay/Josiah_theory/blob/main/greek.json)         | α β γ              |
+| dictionary | description |
+|------------|-------------|
+| [josiah_us.json](https://github.com/phuertay/Josiah_theory/blob/main/josiah_us.json) | main Josiah theory (US spelling) |
+| [Josiah_afterburner.py](https://github.com/phuertay/Josiah_theory/blob/main/Josiah_afterburner.py) | Python overlay: invents missing [Cheatsheet](Cheatsheet) outlines from `josiah_us.json` only — stack it yourself (e.g. below numbers/Harri) |
+| [greek.json](https://github.com/phuertay/Josiah_theory/blob/main/greek.json) | α β γ |
+
+Theory by [Josiah Tan](https://github.com/Josiah-tan).
 
 
 # Goals
